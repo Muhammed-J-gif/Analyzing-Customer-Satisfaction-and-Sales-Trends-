@@ -123,4 +123,4 @@ The notebook loads the dataset from `data/` automatically.
 
 ## Author
 
-**Muhammed J.** · [GitHub](https://github.com/Muhammed-J-gif)
+**Muhammed Jangana** · [GitHub](https://github.com/Muhammed-J-gif)
